@@ -1,6 +1,17 @@
 const list:{
 	[key:string]:string[]
 } = {
+	"update":["update","updated","updated","updates","updating"],
+	"date":["date","dated","dated","dates","dating"],
+	"conjugate":["conjugate","conjugated","conjugated","conjugates","conjugating"],
+	"ate":["eat","ate","eaten","eats","eating"],
+	"overate":["overeat","overate","overeaten","overeats","overeating"],
+	"mimic":["mimic","mimicked","mimicked","mimics","mimicking"],
+	"panic":["panic","panicked","panicked","panics","panicking"],
+	"picnic":["picnic","picnicked","picnicked","picnics","picnicking"],
+	"traffic":["traffic","trafficked","trafficked","traffics","trafficking"],
+	"arc":["arc","arced","arced","arcs","arcing"],
+	"sync":["sync","synced","synced","syncs","syncing"],
 	"sublet":["sublet","sublet","sublet","sublets","subletting"],
 	"sunburn":["sunburn","sunburnt","sunburnt","sunburns","sunburning"],
 	"telecast":["telecast","telecast","telecast","telecasts","telecasting"],

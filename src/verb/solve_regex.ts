@@ -93,6 +93,17 @@ const rules = [
 		}
 	},
 
+	// Add k before vowel endings in verbs such as panic and mimic.
+	{
+		test: /ic$/,
+		transform: function (vb: string, to: string): string {
+			if (to === "VBZ") return vb + 's';
+			if (to === "VBG") return vb + 'king';
+			if (to === "VBN" || to === "VBD") return vb + 'ked';
+			return vb;
+		}
+	},
+
 	// default (regular)
 	{
 		test: /./,
