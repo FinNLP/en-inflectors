@@ -20,6 +20,9 @@ const conjugate = function (input: string, to: string = "VBP"): string {
 	// try to strip the verb
 	// "foreseeing" => "seeing"
 	let stripped = trySimilar.strip(input);
+	// A stripped "ate" is usually a regular ending, not the past of "eat".
+	// Known forms such as "ate" and "overate" were matched above.
+	if (stripped === "ate") return regex.solve(input, to);
 	if (stripped) {
 		// the stripping result is in the dictionary (doesn't have to be VBP)
 		let lookupStripped = list.lookup(stripped)[toIndex];
